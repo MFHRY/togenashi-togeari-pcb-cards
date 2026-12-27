@@ -7,6 +7,7 @@ Decorative double-sided **100 × 60 mm** (`R=4 mm`, `1.6 mm` FR4) PCB character 
 ---
 
 ## 8K Dual-Sided Showcase / 双面 8K 渲染展示
+![TOGENASHI TOGEARI All-5 Family 8K Poster](renders_8k/TOGETOGE_ALL5_FAMILY_8K_POSTER.png)
 
 ### 安和 昴 · Awa Subaru (486) — DRUMS
 ![Awa Subaru 486 8K Showcase](renders_8k/GBC486_FINAL_SPLIT6_DUAL_8K_SHOWCASE.png)
